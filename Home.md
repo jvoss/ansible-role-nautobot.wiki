@@ -1,1 +1,1 @@
-[External Authentication (LDAP)](../External-Authentication-(LDAP))
+[External Authentication (LDAP)](../wiki/External-Authentication-(LDAP))
