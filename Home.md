@@ -1,1 +1,1 @@
-Welcome to the ansible-role-nautobot wiki!
+[External Authentication (LDAP)](../External-Authentication-(LDAP))
