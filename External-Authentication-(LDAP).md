@@ -1,5 +1,3 @@
-# LDAP Authentication
-
 This guide explains how to use this role to deploy LDAP authentication for Nautobot.
 
 ## Requirements
