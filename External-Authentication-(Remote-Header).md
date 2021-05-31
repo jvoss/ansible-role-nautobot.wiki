@@ -57,3 +57,22 @@ nautobot_external_auth_default_permissions:
   tenancy.view_tenant: null
   tenancy.view_tenantgroup: null
 ```
+
+## Proxy configuration
+
+Sample Caddy configuration for testing:
+
+```
+caddy_config: |
+  :8080 {
+    route /static* {
+      uri strip_prefix /static
+      root * {{ nautobot_root }}/static
+      file_server
+    }
+
+    reverse_proxy http://127.0.0.1:8001 {
+      header_up Remote-User testuser
+    }
+  }
+```
